@@ -144,10 +144,6 @@
     height: auto;
     padding: var(--space-xxl) 0;
   }
-
-  .scroll-indicator {
-    display: none;
-  }
 }
 
 /* Container Queries pour composants */
@@ -193,8 +189,7 @@
   .site-header,
   .hero,
   .reservation-section,
-  .site-footer,
-  .scroll-indicator {
+  .site-footer {
     display: none;
   }
 
