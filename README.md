@@ -5,6 +5,9 @@ Site vitrine du restaurant **Le Réconfort**, cuisine béninoise authentique (Pa
 > **Projet fictif.** Le restaurant Le Réconfort n'existe pas : son nom, son
 > adresse, son menu et ses coordonnées ont été créés pour ce projet de
 > démonstration.
+
+**Fiche du projet :** [dev-chris06.github.io/projets/site-restaurant.html](https://dev-chris06.github.io/projets/site-restaurant.html).
+
 HTML / CSS / JavaScript vanilla, sans framework ni étape de build : le site fonctionne tel quel.
 
 ## Structure du projet
